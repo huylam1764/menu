@@ -1,0 +1,107 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F8F5F2; /* Màu nền hơi be, ấm cúng */
+    color: #4A4A4A; /* Màu chữ chính, dễ đọc */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.menu-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px dashed #D3D3D3;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 48px;
+    font-weight: 700;
+    color: #84A98C; /* Màu xanh lá từ logo */
+    line-height: 1;
+}
+
+.beverage-text {
+    margin: 0;
+    color: #A0522D; /* Màu nâu từ logo */
+    font-size: 18px;
+}
+
+.info {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.info p {
+    margin: 5px 0;
+}
+
+.category h2 {
+    font-size: 24px;
+    color: #84A98C;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 15px 0;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.item-details {
+    margin-right: 15px;
+}
+
+.item-name {
+    font-weight: 500;
+    font-size: 16px;
+    margin: 0;
+}
+
+.item-desc {
+    font-size: 13px;
+    color: #6c757d;
+    margin: 4px 0 0 0;
+}
+
+.item-prices {
+    display: flex;
+    gap: 15px;
+    white-space: nowrap;
+    font-weight: 500;
+    color: #4A4A4A;
+}
+
+footer {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px dashed #D3D3D3;
+}
+
+.notes p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #6c757d;
+}
